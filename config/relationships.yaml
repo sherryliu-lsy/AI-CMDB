@@ -1,0 +1,42 @@
+# config/relationships.yaml
+relationships:
+  # One-to-Many: User owns multiple Devices
+  user_devices:
+    type: one_to_many
+    parent: User
+    child: Device
+    parent_key: id
+    child_foreign_key: assigned_user_id
+    back_populates: 
+      parent: devices
+      child: assigned_user
+  
+  # Many-to-Many: Users use Apps
+  user_apps:
+    type: many_to_many
+    left: User
+    right: App
+    association_table: user_apps
+    back_populates:
+      left: apps
+      right: users
+  
+  # Self-Referential: App depends on Apps
+  app_dependencies:
+    type: self_referential
+    model: App
+    association_table: app_dependencies
+    foreign_key_left: app_id
+    foreign_key_right: depends_on_id
+    back_populates: dependencies
+    backref: dependent_apps
+  
+  # Self-Referential: Device depends on Devices
+  device_dependencies:
+    type: self_referential
+    model: Device
+    association_table: device_dependencies
+    foreign_key_left: device_id
+    foreign_key_right: depends_on_id
+    back_populates: dependencies
+    backref: dependent_devices

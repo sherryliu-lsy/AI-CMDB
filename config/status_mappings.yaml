@@ -1,0 +1,49 @@
+# config/status_mappings.yaml
+status_mappings:
+  active:
+    - active
+    - online
+    - running
+    - up
+    - operational
+    - enabled
+    - in-use
+    - available
+  
+  offline:
+    - offline
+    - down
+    - inactive
+    - unavailable
+    - unreachable
+    - disconnected
+    - disabled
+  
+  retired:
+    - retired
+    - decommissioned
+    - deprecated
+    - eol
+    - end-of-life
+    - archived
+  
+  pending:
+    - pending
+    - provisioning
+    - installing
+    - setup
+    - configuring
+    - initializing
+
+# Optional: Add user status mappings for future use
+user_status_mappings:
+  active:
+    - active
+    - enabled
+    - current
+  
+  inactive:
+    - inactive
+    - disabled
+    - suspended
+    - locked

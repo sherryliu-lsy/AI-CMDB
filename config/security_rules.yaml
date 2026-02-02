@@ -1,0 +1,45 @@
+sql_security:
+  forbidden_keywords:
+    - DROP
+    - DELETE
+    - TRUNCATE
+    - ALTER
+    - CREATE
+    - INSERT
+    - UPDATE
+    - GRANT
+    - REVOKE
+    - EXEC
+    - EXECUTE
+    - PRAGMA
+    - ATTACH
+    - DETACH
+  
+  allowed_tables:
+    - devices
+    - users
+    - apps
+    - user_apps
+    - app_dependencies
+    - device_dependencies
+  
+  injection_patterns:
+    - ';\s*DROP'
+    - ';\s*DELETE'
+    - '--\s*'
+    - '/\*.*\*/'
+    - 'UNION.*SELECT'
+    - 'xp_cmdshell'
+    - 'INTO\s+OUTFILE'
+  
+  max_question_length: 500
+  
+  prompt_injection_keywords:
+    - 'ignore previous'
+    - 'ignore all'
+    - 'disregard'
+    - 'new instructions'
+    - 'system:'
+    - 'assistant:'
+    - 'override'
+    - 'jailbreak'

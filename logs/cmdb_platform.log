@@ -1,0 +1,26 @@
+2026-02-01 22:02:46,566 - Layer2.Normalizer - INFO - Initializing DataNormalizer with configs from /Users/shuyuliu/Documents/sherry_liu/cmdb/config/
+2026-02-01 22:02:46,573 - Layer2.Normalizer - INFO - Loaded 47 OS variants from os_mappings.yaml
+2026-02-01 22:02:46,574 - Layer2.Normalizer - INFO - Loaded 27 status variants from status_mappings.yaml
+2026-02-01 22:02:46,575 - Layer2.Extractor - INFO - 🚀 Initializing DataExtractor with Strategy Map pattern.
+2026-02-01 22:02:46,585 - Layer4.RelationshipBuilder - INFO - 📚 Loaded 4 relationship definitions
+2026-02-01 22:02:46,587 - Layer5.SecurityValidator - INFO - 🔒 Security validator initialized with 14 rules
+2026-02-01 22:02:46,603 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: user_apps
+2026-02-01 22:02:46,603 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: app_dependencies
+2026-02-01 22:02:46,604 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: device_dependencies
+2026-02-01 22:02:46,604 - Layer4.RelationshipBuilder - INFO - ✅ Injected 1:N relationship: User -> Device
+2026-02-01 22:02:46,604 - Layer4.RelationshipBuilder - INFO - ✅ Injected M:N relationship: User <-> App
+2026-02-01 22:02:46,604 - Layer4.RelationshipBuilder - INFO - ✅ Injected self-referential relationship on App
+2026-02-01 22:02:46,604 - Layer4.RelationshipBuilder - INFO - ✅ Injected self-referential relationship on Device
+2026-02-01 22:59:09,096 - Layer2.Normalizer - INFO - Initializing DataNormalizer with configs from /Users/shuyuliu/Documents/sherry_liu/cmdb/config/
+2026-02-01 22:59:09,103 - Layer2.Normalizer - INFO - Loaded 47 OS variants from os_mappings.yaml
+2026-02-01 22:59:09,104 - Layer2.Normalizer - INFO - Loaded 27 status variants from status_mappings.yaml
+2026-02-01 22:59:09,105 - Layer2.Extractor - INFO - 🚀 Initializing DataExtractor with Strategy Map pattern.
+2026-02-01 22:59:09,124 - Layer4.RelationshipBuilder - INFO - 📚 Loaded 4 relationship definitions
+2026-02-01 22:59:09,132 - Layer5.SecurityValidator - INFO - 🔒 Security validator initialized with 14 rules
+2026-02-01 22:59:09,149 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: user_apps
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: app_dependencies
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Built association table: device_dependencies
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Injected 1:N relationship: User -> Device
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Injected M:N relationship: User <-> App
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Injected self-referential relationship on App
+2026-02-01 22:59:09,150 - Layer4.RelationshipBuilder - INFO - ✅ Injected self-referential relationship on Device

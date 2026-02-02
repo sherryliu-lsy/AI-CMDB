@@ -1,0 +1,76 @@
+# OS normalization: variant (lowercase key) -> canonical form
+# Add entries here to extend without code changes. Variants are matched case-insensitively.
+# Structure: canonical_name maps from a list of aliases.
+
+macOS:
+  - macos
+  - mac os
+  - mac os x
+  - darwin
+  - osx
+  - mac osx
+
+Ubuntu 22.04:
+  - ubuntu 22
+  - ubuntu 22.04
+  - ubuntu22
+  - ubuntu 22.04 lts
+
+Ubuntu 20.04:
+  - ubuntu 20
+  - ubuntu 20.04
+  - ubuntu20
+  - ubuntu 20.04 lts
+
+Ubuntu 24.04:
+  - ubuntu 24
+  - ubuntu 24.04
+  - ubuntu24
+
+Windows 10:
+  - windows 10
+  - win10
+  - win 10
+  - microsoft windows 10
+
+Windows 11:
+  - windows 11
+  - win11
+  - win 11
+  - microsoft windows 11
+
+Windows Server 2022:
+  - windows server 2022
+  - win server 2022
+  - winserver2022
+
+RHEL 8:
+  - rhel 8
+  - rhel8
+  - red hat enterprise linux 8
+  - red hat 8
+
+RHEL 9:
+  - rhel 9
+  - rhel9
+  - red hat enterprise linux 9
+
+Debian 12:
+  - debian 12
+  - debian12
+  - debian bookworm
+
+Debian 11:
+  - debian 11
+  - debian11
+  - debian bullseye
+
+CentOS 7:
+  - centos 7
+  - centos7
+  - centos linux 7
+
+CentOS Stream 9:
+  - centos stream 9
+  - centos stream9
+  - centos 9

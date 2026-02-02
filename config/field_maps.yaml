@@ -1,0 +1,16 @@
+# Field aliases for each CI type
+device:
+  hostname: ["srv_name", "box", "node_name", "machine_id"]
+  os: ["os_type", "system", "platform"]
+  ip_address: ["ip", "addr", "network_id"]
+  assigned_to: ["assigned_user", "owner", "user", "assigned"]
+
+user:
+  name: ["username", "full_name", "user_id"]
+  email: ["mail", "e-mail"]
+  mfa_enabled: ["mfa", "mfa_status", "two_factor"]
+  apps: ["applications", "assigned_apps"]
+
+app:
+  name: ["app_name", "application"]
+  type: ["category", "app_type"]
