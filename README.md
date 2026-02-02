@@ -1,4 +1,4 @@
-# AI-First CMDB: Configuration Management Database
+# AI-CMDB: Configuration Management Database
 
 An intelligent, AI-powered Configuration Management Database (CMDB) backend that automatically ingests, normalizes, and queries IT infrastructure data using LLM-assisted processing and natural language interfaces.
 
